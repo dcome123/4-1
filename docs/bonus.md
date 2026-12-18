@@ -9,15 +9,15 @@
 - 파일 만들기: `touch <디렉토리>/probe_<계정>.txt`
 - 진입: `cd <디렉토리> && pwd`
 
-칸은 성공하면 "됨", 거부되면 화면에 나온 메시지 원문이다.
+칸은 성공하면 "가능", 거부되면 화면에 나온 메시지 원문이다.
 
 | 계정 | 디렉토리 | 목록 읽기 | 파일 만들기 | 진입 |
 |---|---|---|---|---|
-| 자기 계정 (`learner`) | `/srv/practice` | 됨 | 됨 | 됨 |
+| 자기 계정 (`learner`) | `/srv/practice` | 가능 | 가능 | 가능 |
 | 자기 계정 (`learner`) | `/srv/practice/shared` | `ls: cannot open directory '/srv/practice/shared': Permission denied` | `touch: cannot touch '/srv/practice/shared/probe_learner.txt': Permission denied` | `-bash: cd: /srv/practice/shared: Permission denied` |
-| `devuser` | `/srv/practice` | 됨 | `touch: cannot touch '/srv/practice/probe_devuser.txt': Permission denied` | 됨 |
-| `devuser` | `/srv/practice/shared` | 됨 | 됨 | 됨 |
-| `guestuser` | `/srv/practice` | 됨 | `touch: cannot touch '/srv/practice/probe_guestuser.txt': Permission denied` | 됨 |
+| `devuser` | `/srv/practice` | 가능 | `touch: cannot touch '/srv/practice/probe_devuser.txt': Permission denied` | 가능 |
+| `devuser` | `/srv/practice/shared` | 가능 | 가능 | 가능 |
+| `guestuser` | `/srv/practice` | 가능 | `touch: cannot touch '/srv/practice/probe_guestuser.txt': Permission denied` | 가능 |
 | `guestuser` | `/srv/practice/shared` | `ls: cannot open directory '/srv/practice/shared': Permission denied` | `touch: cannot touch '/srv/practice/shared/probe_guestuser.txt': Permission denied` | `bash: cd: /srv/practice/shared: Permission denied` |
 
 ## 해석
